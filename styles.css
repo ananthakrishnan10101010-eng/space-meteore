@@ -1,0 +1,21 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --accent:#14b8a6; --muted:#9aa6b2; --glass: rgba(255,255,255,0.02);
+  color:#e6eef6; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+body{ margin:0; background:linear-gradient(180deg,#071025 0%,#07192a 100%); min-height:100vh; }
+header{ padding:20px; text-align:center; }
+h1{ margin:0; font-size:1.6rem; }
+.muted{ color:var(--muted); margin-top:6px; }
+main{ padding:18px; max-width:1200px; margin:0 auto; }
+.controls{ display:flex; gap:18px; }
+.column{ flex:1; background:var(--glass); padding:12px; border-radius:12px; box-shadow: 0 6px 24px rgba(0,0,0,0.6); }
+label{ display:block; font-size:0.85rem; margin-top:10px; color:var(--muted); }
+input, select, button{ width:100%; padding:8px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit; margin-top:6px; }
+.grid{ display:grid; grid-template-columns: repeat(2,1fr); gap:8px; }
+.primary{ background:var(--accent); color:#032; border:none; margin-top:14px; cursor:pointer; font-weight:600; }
+.viz{ margin-top:18px; background:var(--glass); padding:12px; border-radius:12px; }
+#svgContainer{ width:100%; height:500px; background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent); border-radius:8px; }
+pre{ white-space:pre-wrap; font-size:0.9rem; color:#dbeafe; background:transparent; }
+#results{ padding:8px; background:rgba(255,255,255,0.02); border-radius:8px; color:var(--muted); }
+.small{ font-size:0.8rem; }
+footer{ padding:12px; text-align:center; color:var(--muted); }
